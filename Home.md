@@ -27,12 +27,10 @@ public void testMethod(); and try to write a @Test annotation. If the @Test anno
 Now the TestNG libraries will get added. Click an "Apply" and Ok. 
 
   public class TestExample{
-  
-    @Test
+      @Test
     public void testTestNG(){
     System.out.println("Right click and Run as TestNG test");
     }
-
   }
 
 
