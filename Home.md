@@ -22,7 +22,8 @@ TestNG is designed to cover all categories of tests: unit, functional, end-to-en
 Eclipse Neon. 
 
 ### How to test or check whether TestNG was installed successfully? 
-Create a mew "Java Project". Create a new class called TestNGVerify. Write a method 
-public void testMethod(); and try to write a @Test annotation. If the @Test annotation is not being shown go to Project Properties. Click on Java Build Path and add Library. Select TestNG and then click Next and then click "Finish". 
-Now the TestNG libraries will get added. Click an "Apply" and Ok. 
+1. Create a mew "Java Project". 
+2. Create a new class called TestNGVerify. 
+3. Write a method public void testMethod(); and try to write a @Test annotation. If the @Test annotation is not being shown go to Project Properties. Click on Java Build Path and add Library. Select TestNG and then click Next and then click "Finish". 
+4. Now the TestNG libraries will get added. Click an "Apply" and Ok. 
 
