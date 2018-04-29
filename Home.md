@@ -29,9 +29,9 @@ Now the TestNG libraries will get added. Click an "Apply" and Ok.
   public class TestExample
   {
       @Test
-    public void testTestNG(){
-    System.out.println("Right click and Run as TestNG test");
-    }
+      public void testTestNG(){
+      System.out.println("Right click and Run as TestNG test");
+      }
   }
 
 
