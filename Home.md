@@ -11,8 +11,12 @@ TestNG is a testing framework. It is inspired by JUnit and NUnit but introducing
 TestNG is designed to cover all categories of tests: unit, functional, end-to-end, integration, etc. 
 
 ### How to configure TestNG in Eclipse? 
-Open Eclipse. Go to "Help", then click "Marketplace". Search for "TestNG" and then hit "Go". Click on "Install". TestNG M2E Integration Optioal. Select both and click "Confirm" button. 
-It will take some time to install. Restart the eclipse, and TestNG should be available for use. 
+- 1. Open Eclipse. Go to "Help", then click "Marketplace". 
+- 2. Search for "TestNG" and then hit "Go". 
+- 3. Click on "Install". TestNG M2E Integration Optioal. 
+- 4. Select both and click "Confirm" button. 
+- 5. Accept the license
+- 6. It will take some time to install. Restart the eclipse, and TestNG should be available for use. 
 
 ### Which is the latest version of Eclipse? 
 Eclipse Neon. 
