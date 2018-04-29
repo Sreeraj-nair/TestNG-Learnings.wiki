@@ -26,7 +26,8 @@ Create a mew "Java Project". Create a new class called TestNGVerify. Write a met
 public void testMethod(); and try to write a @Test annotation. If the @Test annotation is not being shown go to Project Properties. Click on Java Build Path and add Library. Select TestNG and then click Next and then click "Finish". 
 Now the TestNG libraries will get added. Click an "Apply" and Ok. 
 
-  public class TestExample{
+  public class TestExample
+  {
       @Test
     public void testTestNG(){
     System.out.println("Right click and Run as TestNG test");
