@@ -41,24 +41,25 @@ import org.testng.annotations.Test;
 
 public class Annotations {
 	
-		//First
+		//Before suite will execute first - once
 		@BeforeSuite
 		public void beforeSuite(){
 			System.out.println("beforeSuite()");
 		}
 		
-		//Second
+		//Before Test will execute second - once 
 		@BeforeTest
 		public void beforeTest(){
 			System.out.println("beforeTest()");
 		}
 		
-		//
+		//Before Class will execute third - once 
 		@BeforeClass
 		public void beforeClass(){
 		System.out.println("beforeClass()");
 		}
 	
+                //Test Method will execute forth once
 		@Test
 		public void test1(){
 		System.out.println("test1()");
@@ -96,5 +97,5 @@ public class Annotations {
 
 }
 
-Output: 
-![](C:\Users\shrnair\Desktop\AnnotationsOutput.PNG)
+Output: BeforeSuite > BeforeTest > BeforeClass > BeforeMethod > Test1 > AfterMethod > BeforeMethod > Test2 > AfterMethod > AfterClass > AfterTest > TestNG will write all the results and then last > AfterSuite
+
