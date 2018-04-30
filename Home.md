@@ -112,15 +112,14 @@ afterTest()
 PASSED: test1
 PASSED: test2
 
-===============================================
+
     Default test
     Tests run: 2, Failures: 0, Skips: 0
-===============================================
 
 afterSuite()
 
-===============================================
+
 Default suite
 Total tests run: 2, Failures: 0, Skips: 0
-===============================================
+
 
