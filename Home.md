@@ -97,31 +97,4 @@ public class Annotations {
 }
 
 Output: 
-[RemoteTestNG] detected TestNG version 6.14.2
-beforeSuite()
-beforeTest()
-beforeClass()
-beforeMethod()
-test1()
-afterMethod()
-beforeMethod()
-test2()
-afterMethod()
-afterClass()
-afterTest()
-PASSED: test1
-PASSED: test2
-
-
-    Default test
-    Tests run: 2, Failures: 0, Skips: 0
-
-afterSuite()
-
-
-Default suite
-Total tests run: 2, Failures: 0, Skips: 0
-
-***
-
-
+![](C:\Users\shrnair\Desktop\AnnotationsOutput.PNG)
